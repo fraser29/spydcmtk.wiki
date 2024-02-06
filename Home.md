@@ -4,8 +4,8 @@
 
 *spydcmtk* can be divided into the following primary roles: 
 
-Organisation
+[Organisation](Organisation)
 
-Conversion
+[Conversion](Conversion)
 
-Query
+[Query](Query)
